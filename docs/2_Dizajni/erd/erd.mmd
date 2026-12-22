@@ -1,0 +1,12 @@
+erDiagram
+  ROLES ||--o{ USERS : ka
+  USERS ||--o{ ORDERS : krijon
+  CATEGORIES ||--o{ PRODUCTS : permban
+  ORDERS ||--|{ ORDER_ITEMS : permban
+  PRODUCTS ||--o{ ORDER_ITEMS : perfshihet
+  ROLES { int id PK string name }
+  USERS { int id PK int role_id FK string full_name string email }
+  CATEGORIES { int id PK string name }
+  PRODUCTS { int id PK int category_id FK string name decimal price int stock }
+  ORDERS { int id PK int user_id FK string customer_name string phone decimal total }
+  ORDER_ITEMS { int id PK int order_id FK int product_id FK int quantity decimal unit_price }

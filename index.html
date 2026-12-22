@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dyqani - Gjin Gazulli</title>
+    <link rel="stylesheet" href="css/Projekti.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">GG</div>
+    <div>
+        <h1>Dyqani Gjin Gazulli</h1>
+        <p>Dyqani zyrtar i shkollës sonë</p>
+    </div>
+</header>
+
+<nav>
+    <a href="#home">Ballina</a>
+    <a href="#products">Produktet</a>
+    <a href="#orders">Porositë</a>
+    <a href="#contact">Kontakti</a>
+</nav>
+
+<section class="hero" id="home">
+    <h2>Mirë se vini në dyqanin tonë!</h2>
+    <p>Gjithçka që ju nevojitet për shkollë në një vend.</p>
+    <a href="#products" class="hero-btn">Shiko produktet</a>
+</section>
+
+<section class="products-section" id="products">
+    <h2>Produktet tona</h2>
+    <p class="subtitle">Zgjedh produktet që dëshiron të porosisësh.</p>
+
+    <div class="products" id="product-list"></div>
+</section>
+
+<section class="cart-section" id="orders">
+    <h2>Shporta juaj 🛒</h2>
+    <div id="cart-items">
+        <p>Shporta është e zbrazët.</p>
+    </div>
+
+    <h3>Totali: <span id="total">0.00</span> €</h3>
+
+    <h2 class="order-title">Plotëso porosinë</h2>
+
+    <form id="order-form">
+        <input type="text" id="name" placeholder="Emri dhe mbiemri" required>
+
+        <input type="text" id="class" placeholder="Klasa (p.sh. 11/1)" required>
+
+        <input type="tel" id="phone" placeholder="Numri i telefonit" required>
+
+        <button type="submit">Dërgo porosinë</button>
+    </form>
+
+    <div id="message"></div>
+</section>
+
+<footer id="contact">
+    <h3>Shkolla "Gjin Gazulli"</h3>
+    <p>Dyqani i shkollës - Projekt shkollor</p>
+    <p>© 2026 Të gjitha të drejtat e rezervuara.</p>
+</footer>
+
+<script src="js/Projektiii.js"></script>
+</body>
+</html>
+
